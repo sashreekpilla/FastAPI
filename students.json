@@ -1,0 +1,20 @@
+{
+    "ST001":{
+        "name": "sam",
+        "city": "Bangalore",
+        "age":25,
+        "problems_solved": 76
+    },
+    "ST002":{
+        "name": "Sundar",
+        "city": "Hyderabad",
+        "age":27,
+        "problems_solved": 78
+    },
+    "ST003":{
+        "name": "Abhishek",
+        "city": "Chennai",
+        "age":21,
+        "problems_solved": 89
+    }
+}
